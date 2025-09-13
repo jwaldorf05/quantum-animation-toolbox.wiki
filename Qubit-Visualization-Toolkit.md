@@ -1,4 +1,4 @@
-## Qubit Visualization Toolkit: `quera_qubit_lib.py`
+## Qubit Visualization Toolkit: `quantum_qubit_lib.py`
 
 A compact Manim GL helper-library that lets you **draw, animate, and interact with
 arrays of qubits**—plus the laser tweezers and glow effects you need to represent qubit motions within a quantum processor.
