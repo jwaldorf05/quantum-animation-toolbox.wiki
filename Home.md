@@ -3,7 +3,7 @@
 
 # Quantum Animation Toolbox
 
-**Disclaimer** this library was initially developed as an internship project at QuEra. It is **not** an official QuEra producted and is **not maintained by QuEra**.
+**Disclaimer** this library was initially developed as an internship project at QuEra. It is **not** an official QuEra product and is **not maintained by QuEra**.
 
 This library was made to create quantum circuits and qubit visualization of QuEra processors in [ManimGL](https://github.com/3b1b/manim), as well as providing QuEra styling for animations. 
 
