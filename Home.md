@@ -1,4 +1,5 @@
-<img src="https://github.com/user-attachments/assets/7544e3be-2b39-4286-b679-6bc42e2b2f41" alt="QuEra Animation Toolbox Logo" style="width:100%; height:auto;">
+<img  alt="LandscapeLogo" src="https://github.com/user-attachments/assets/01526acc-cae2-4d18-97d1-3b196891c671" style="width:100%; height:auto;" />
+
 
 # Quantum Animation Toolbox
 
