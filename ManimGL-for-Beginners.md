@@ -1,6 +1,4 @@
-### by Jonathan Waldorf
-
-Now that we’ve set up our ManimGL configuration in [this guide](https://www.notion.so/ManimGL-Setup-Guide-Mac-210f86eeff3c809f814dc086659c5323?pvs=21), let’s learn how to use this software to make animations! We’ll be going through the [example scenes](https://3b1b.github.io/manim/getting_started/example_scenes.html) provided by the ManimGL documentation to see what this software is capable of. Although renderings and explanations can be found on the [website](https://3b1b.github.io/manim/getting_started/example_scenes.html), these scenes were downloaded on our device when we installed ManimGL. Assuming we were just in our `Animation_Projects` folder, we’re going to take a step back by typing `cd ..` and enter the `manim` folder instead with `cd manim`. In here there should be a file called `example_scenes.py` that we’ll open in Sublime.
+Now that we’ve set up our ManimGL configuration in [this guide](), let’s learn how to use this software to make animations! We’ll be going through the [example scenes](https://3b1b.github.io/manim/getting_started/example_scenes.html) provided by the ManimGL documentation to see what this software is capable of. Although renderings and explanations can be found on the [website](https://3b1b.github.io/manim/getting_started/example_scenes.html), these scenes were downloaded on our device when we installed ManimGL. Assuming we were just in our `Animation_Projects` folder, we’re going to take a step back by typing `cd ..` and enter the `manim` folder instead with `cd manim`. In here there should be a file called `example_scenes.py` that we’ll open in Sublime.
 
 # Interactive Scenes
 
@@ -56,7 +54,7 @@ class InteractiveDevelopment(Scene):
 We can render this scene using `manimgl example_scenes.py InteractiveDevelopment` . At first glance, it seems that this code would move the code around like so:
 
 
-https://github.com/user-attachments/assets/520c9066-6fdc-4f5d-9e08-98ab26430cda
+https://github.com/user-attachments/assets/869addfc-ffcd-4e80-b7f9-318be556951d
 
 
 However, since we have the `self.embed` command, the animation halts after the square is made and a python shell is opened. All the code after that point is not run, so you can try copying and pasting some of these lines of code into the shell to mess around:
@@ -122,7 +120,7 @@ lambda p: [
 We can run this using `manimgl example_scenes.py AnimatingMethods` :
 
 
-https://github.com/user-attachments/assets/40819ea5-a5f0-4c54-810c-7b28ce055169
+https://github.com/user-attachments/assets/638ae352-3e71-4685-b8f8-47c4d237b07d
 
 
 # Text Example
@@ -170,7 +168,8 @@ class TextExample(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/e447644b-15be-4ed8-9223-d6cf7ad11994
+https://github.com/user-attachments/assets/51f72840-241c-49bb-875b-b8406cfc7604
+
 
 
 # Tex Transform Example
@@ -248,8 +247,7 @@ class TexTransformExample(Scene):
         self.wait()
 ```
 
-
-https://github.com/user-attachments/assets/0b6aaa27-7855-4fff-ae47-ade45a197082
+https://github.com/user-attachments/assets/752e53a7-e920-4f25-8ec3-241929d796b9
 
 
 # Tex Indexing Example
@@ -309,7 +307,7 @@ class TexIndexing(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/6be1b2ce-0c3b-4ccd-9d85-8a2b11cf170a
+https://github.com/user-attachments/assets/bcc833f8-83ad-41c2-9ca1-c49f017efacd
 
 
 # Updaters Example
@@ -376,7 +374,7 @@ class UpdatersExample(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/caef9ff1-eb2a-4bcf-ada9-9d7a4fb49ff2
+https://github.com/user-attachments/assets/ea68a001-ccaa-4893-8773-b4f705803cc5
 
 
 # Coordinate System Example
@@ -462,7 +460,7 @@ class CoordinateSystemExample(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/4d3d3dbb-f03e-407c-9550-3ab9cc126ea1
+https://github.com/user-attachments/assets/edf6f86e-c65b-436a-b94e-6744c0c7d24b
 
 
 # Graph Example
@@ -550,7 +548,7 @@ class GraphExample(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/d55f7753-9039-40b1-a253-fafe14e4fc2b
+https://github.com/user-attachments/assets/e3e3668a-727a-4e7f-830a-b53efd9a0f30
 
 
 # Surface Example
@@ -650,7 +648,7 @@ class SurfaceExample(Scene):
 ```
 
 
-https://github.com/user-attachments/assets/bb8f4c33-c80b-4523-b2b2-6d76ad148684
+https://github.com/user-attachments/assets/403f90a6-308c-4557-86ab-193e60b322f0
 
 
  **If you want to try dragging around this 3D scene, at the very end add `self.embed()` before you run `manimgl example_scenes.py SurfaceExample`**
@@ -717,7 +715,8 @@ class OpeningManimExample(Scene):
         self.wait(2)
 ```
 
-https://github.com/user-attachments/assets/1c46114c-76d2-43f8-b3ac-d86605eeb884
+
+https://github.com/user-attachments/assets/08702949-3efc-44b9-ad83-29cdeb40bc3a
 
 
 # Command Line Interface Flags
